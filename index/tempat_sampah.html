@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pembuatan Tempat Sampah dari Tutup Botol</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap');
+
+    * { margin:0; padding:0; box-sizing:border-box; }
+
+    html {
+      scroll-padding-top: 100px;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: linear-gradient(135deg, #FFF3F3, #FFFFFF);
+      color: #000000;
+      line-height: 1.7;
+      padding: 30px 15px;
+      padding-top: 90px !important;
+    }
+
+    .section {
+      scroll-margin-top: 120px;
+    }
+
+    .navbar {
+      width: 100%;
+      padding: 12px 25px;
+      background: #b54e4e;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 9999;
+      box-shadow: 0 3px 15px rgba(0,0,0,0.15);
+    }
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-logo {
+      width: 55px !important;
+      height: auto !important;
+      border-radius: 6px;
+      object-fit: contain;
+      margin: 0 !important;
+      display: block;
+    }
+
+    .logo { 
+      font-size: 1.4rem; 
+      font-weight: 700; 
+      color: white;
+    }
+
+    .nav-right { display: flex; gap: 18px; }
+    .nav-right a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 6px 10px;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+    .nav-right a:hover { background: #8f0000; }
+
+    @media (max-width: 600px) {
+      .nav-right { gap: 10px; }
+      .navbar { padding: 10px 15px; }
+    }
+
+    .image-container {
+      text-align: center;
+    }
+
+    .image-container img {
+      width: 200px;
+      height: auto;
+      background: transparent;
+    }
+
+    .container {
+      max-width: 950px;
+      background: #fff;
+      margin: 50px auto;
+      padding: 40px 50px;
+      border-radius: 15px;
+      box-shadow: 0 4px 25px rgba(0,0,0,0.1);
+      border: 2px solid #f5d0d7;
+    }
+
+    h1 {
+      text-align: center;
+      color: #ff6f91;
+      font-size: 2.3em;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #ff748c;
+      border-left: 6px solid #f8a2b4;
+      padding-left: 12px;
+      margin-top: 35px;
+      font-size: 1.4em;
+    }
+
+    p {
+      text-align: justify;
+      font-size: 1.05em;
+      margin-bottom: 15px;
+    }
+
+    ul {
+      background: #fde6ec;
+      padding: 20px 30px;
+      border-radius: 10px;
+      list-style: none;
+      margin: 10px 0 25px;
+    }
+
+    ul li::before {
+      content: "🌸 ";
+      margin-right: 5px;
+    }
+
+    ol {
+      background: #fff1f6;
+      padding: 20px 30px;
+      border-radius: 10px;
+      margin: 10px 0 25px;
+      border: 1px solid #f5d0d7;
+    }
+
+    ol li {
+      margin: 10px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      margin-bottom: 20px;
+      font-size: 1em;
+    }
+
+    table th, table td {
+      border: 1px solid #ffced9;
+      padding: 10px;
+      text-align: left;
+    }
+
+    table th {
+      background: #ff9bad;
+      color: #ffeef2;
+      text-align: center;
+    }
+
+    table tr:nth-child(even) {
+      background: #fde6ec;
+    }
+
+    .highlight {
+      background: #fde6ec;
+      padding: 15px;
+      border-left: 5px solid #ff9bad;
+      border-radius: 8px;
+      margin-bottom: 25px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      color: #777;
+      font-size: 0.9em;
+      padding-top: 15px;
+      border-top: 1px solid #f5d0d7;
+    }
+
+    .title-decor {
+      text-align: center;
+      font-size: 1.1em;
+      color: #ff8a9c;
+      margin-bottom: 40px;
+    }
+
+    strong {
+      color: #b1003a;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="navbar">
+    <div class="nav-left">
+      <img src="../ASSET/Logo/Logo.png" alt="Logo" class="brand-logo">
+      <span class="logo">Naterra</span>
+    </div>
+    <nav class="nav-right">
+      <a href="kolaborasi.html">Home</a>
+      <a href="#about">About</a>
+      <a href="#service">Service</a>
+      <a href="#contact">Contact</a> 
+      <a href="#team">Team</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h1>Pembuatan Tempat Sampah dari Tutup Botol</h1>
+
+    <div class="image-container">
+      <img src="../ASSET/Img/Tempat sampah.jpeg" alt="Tempat sampah dari tutup botol">
+    </div>
+
+    <div class="title-decor">Proyek Daur Ulang Kreatif ♻️ Bernuansa Pink 🌸</div>
+
+    <h2 class="section" id="about">🔹 Latar Belakang</h2>
+    <p>Sampah plastik seperti tutup botol sering terbuang dan mencemari lingkungan. Dengan kreativitas, tutup botol dapat didaur ulang menjadi <strong>tempat sampah</strong> yang menarik dan bermanfaat.</p>
+
+    <h2>🔹 Tujuan</h2>
+    <ul>
+      <li>Mengurangi limbah plastik melalui daur ulang.</li>
+      <li>Membuat produk bermanfaat dari barang bekas.</li>
+      <li>Meningkatkan kesadaran menjaga kebersihan.</li>
+      <li>Membuka peluang usaha ramah lingkungan.</li>
+    </ul>
+
+    <h2 class="section" id="service">🔹 Bahan dan Alat</h2>
+
+    <div class="highlight">
+      <strong>Bahan:</strong>
+      <ul>
+        <li>Tutup botol plastik berbagai warna.</li>
+        <li>Kerangka dari kaleng, ember, atau kawat.</li>
+        <li>Lem tembak / lem plastik.</li>
+        <li>Cat atau pilox (opsional).</li>
+      </ul>
+
+      <strong>Alat:</strong>
+      <ul>
+        <li>Lem tembak / alat pemanas lem.</li>
+        <li>Gunting / pisau kecil.</li>
+        <li>Kuas (bila menggunakan cat).</li>
+        <li>Tang (bila memakai kawat).</li>
+      </ul>
+    </div>
+
+    <h2>🔹 Langkah-Langkah Pembuatan</h2>
+    <ol>
+      <li><strong>Menyiapkan tutup botol.</strong> Bersihkan dan kumpulkan sesuai kebutuhan.</li>
+      <li><strong>Membuat kerangka.</strong> Gunakan kaleng, ember, atau kawat sebagai dasar.</li>
+      <li><strong>Menyusun tutup botol.</strong> Tempelkan tutup botol satu per satu hingga tertutup rapat.</li>
+      <li><strong>Penguatan.</strong> Tambah lem pada sela sambungan agar lebih kuat.</li>
+      <li><strong>Finishing.</strong> Hias sesuai selera dengan cat atau pilox.</li>
+    </ol>
+
+    <h2 class="section" id="blog">🔹 Harga Pembuatan, Penjualan, dan Laba</h2>
+
+    <table>
+      <tr>
+        <th>Bahan / Alat</th>
+        <th>Keterangan</th>
+        <th>Harga</th>
+      </tr>
+
+      <tr>
+        <td>Tutup botol bekas</td>
+        <td>Dari limbah plastik</td>
+        <td>Rp 0</td>
+      </tr>
+
+      <tr>
+        <td>Lem tembak</td>
+        <td>5 batang</td>
+        <td>Rp10.000</td>
+      </tr>
+
+      <tr>
+        <td>Kerangka</td>
+        <td>Kaleng / ember bekas</td>
+        <td>Rp 0</td>
+      </tr>
+
+      <tr>
+        <td>Cat / Pilox</td>
+        <td>Untuk hiasan</td>
+        <td>Rp10.000</td>
+      </tr>
+
+      <tr>
+        <th>Total Biaya</th>
+        <th></th>
+        <th>Rp20.000</th>
+      </tr>
+
+      <tr>
+        <td>Harga Jual</td>
+        <td></td>
+        <td>Rp30.000</td>
+      </tr>
+
+      <tr>
+        <td><strong>Laba</strong></td>
+        <td></td>
+        <td><strong>Rp10.000</strong></td>
+      </tr>
+    </table>
+
+    <footer>
+      &copy; 2025 | Proyek Daur Ulang Tutup Botol ♻️ | Kreatif & Ramah Lingkungan 🌸
+    </footer>
+  </div>
+
+</body>
+</html>
